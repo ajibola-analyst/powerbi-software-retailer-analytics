@@ -30,7 +30,7 @@ This high-level view tracks the lifetime performance of the business, capturing 
 #### Dynamic Filtering in Action (October 2025 Drill-Down)
 To demonstrate the dynamic DAX measures and conditional formatting, here is the same Executive view filtered for **October 2025**. The KPIs automatically update: the Red/Green indicators instantly flag a **27.6% dip in revenue** and a **30% drop in transactions** for that specific month.
 
-![Executive Overview October](images/exec-overview-oct.jpg)
+![Executive Overview October](images/exec-overview-october.jpg)
 
 ### 2. Customer Loyalty & Retention Engine
 This page focuses on the "Special Sauce" of the business—the 3+ month active repeat customers. It tracks the acquisition channels that bring in the most loyal users and analyzes discount code efficiency. 
@@ -40,7 +40,7 @@ This page focuses on the "Special Sauce" of the business—the 3+ month active r
 #### Loyalty Engine (October 2025 Drill-Down)
 Filtering by a specific month allows analysts to see exactly which discount codes were utilized during a downturn and how acquisition channels performed under pressure.
 
-![Customer Loyalty October](images/loyalty-engine-oct.jpg)
+![Customer Loyalty October](images/loyalty-engine-october.jpg)
 
 ### 3. Product Performance & Revenue Strategy
 This view shifts the focus to portfolio health. As noted in the strategic insights, it highlights the heavy revenue concentration in annual plans and flags the high refund rate in the Project Management category.
@@ -50,7 +50,7 @@ This view shifts the focus to portfolio health. As noted in the strategic insigh
 #### Product Strategy (October 2025 Drill-Down)
 When filtering for October, the visual tree dynamically adjusts to show exactly which product lines contributed to the month's overall revenue decline, allowing for targeted remediation.
 
-![Product Strategy October](images/product-strategy-oct.jpg)
+![Product Strategy October](images/product-strategy-october.jpg)
 
 ---
 *Built to translate complex data into clear, actionable business narratives.*
